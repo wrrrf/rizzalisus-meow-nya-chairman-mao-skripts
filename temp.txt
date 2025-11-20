@@ -343,6 +343,8 @@ ii  iputils-ping                                  3:20240117-1ubuntu0.1         
 ii  iputils-tracepath                             3:20240117-1ubuntu0.1                    amd64        Tools to trace the network path to a remote host
 ii  iso-codes                                     4.16.0-1                                 all          ISO language, territory, currency, script codes and their translations
 ii  iucode-tool                                   2.3.1-3build1                            amd64        Intel processor microcode tool
+ii  john                                          1.9.0-2build1                            amd64        active password cracking tool
+ii  john-data                                     1.9.0-2build1                            all          active password cracking tool - character sets
 ii  jp2a                                          1.1.1-2ubuntu2                           amd64        converts jpg and png images to ascii
 ii  jq                                            1.7.1-3ubuntu0.24.04.1                   amd64        lightweight and flexible command-line JSON processor
 ii  kbd                                           2.6.4-2ubuntu2                           amd64        Linux console font and keytable utilities
